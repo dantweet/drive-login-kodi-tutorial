@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<title>Termos de Uso — {{name}}</title>
+<meta name="description" content="Termos de Uso do {{name}}, projeto independente de integração entre o Kodi e o Google Drive.">
+<meta property="og:title" content="Termos de Uso — {{name}}">
+<meta property="og:description" content="Termos de Uso do {{name}}, projeto independente de integração entre o Kodi e o Google Drive.">
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="conteudo">
+  <div class="container">
+    <div class="legal-head">
+      <p class="eyebrow">Documento legal</p>
+      <h1>Termos de Uso</h1>
+      <p>{{name}} · Última atualização: {{termsUpdated}}</p>
+    </div>
+    <div class="legal">
+      <nav class="toc" aria-label="Índice"><b>Nesta página</b>
+        <a href="#aceitacao">1. Aceitação</a><a href="#finalidade">2. Finalidade</a><a href="#independente">3. Projeto independente</a><a href="#uso">4. Uso responsável</a><a href="#terceiros">5. Serviços de terceiros</a><a href="#disponibilidade">6. Disponibilidade</a><a href="#responsabilidade">7. Limitação de responsabilidade</a><a href="#alteracoes">8. Alterações</a><a href="#contato">9. Contato</a>
+      </nav>
+      <article>
+        <h2 id="aceitacao">1. Aceitação</h2>
+        <p>Ao utilizar o {{name}}, você concorda com estes termos, no que forem aplicáveis. Se não concordar, não utilize o aplicativo. O tratamento de informações está descrito na <a href="{{root}}privacy/">Política de Privacidade</a>.</p>
+
+        <h2 id="finalidade">2. Finalidade</h2>
+        <p>O aplicativo se destina a facilitar a integração entre o Kodi e os serviços de armazenamento autorizados por você, em especial o Google Drive.</p>
+
+        <h2 id="independente">3. Projeto independente</h2>
+        <p>O {{name}} é um projeto independente e de uso pessoal. Ele:</p>
+        <ul>
+          <li>não é oficialmente afiliado, patrocinado ou endossado pelo Google;</li>
+          <li>não é oficialmente afiliado, patrocinado ou endossado pelo Kodi ou pela Kodi Foundation.</li>
+        </ul>
+        <p>Google, Google Drive e Kodi são marcas de seus respectivos titulares, citadas apenas para identificar os serviços com os quais o projeto se integra.</p>
+
+        <h2 id="uso">4. Uso responsável</h2>
+        <p>Você deve utilizar o aplicativo respeitando:</p>
+        <ul>
+          <li>a legislação aplicável;</li>
+          <li>os direitos autorais;</li>
+          <li>os <a href="{{links.googleTerms}}" rel="noopener">Termos de Serviço do Google</a>;</li>
+          <li>os termos de uso do Kodi;</li>
+          <li>os direitos de terceiros.</li>
+        </ul>
+
+        <h2 id="terceiros">5. Serviços de terceiros</h2>
+        <p>O funcionamento depende de serviços de terceiros, especialmente o Google Drive e o Google OAuth, além do complemento do Kodi e da plataforma que hospeda o servidor de autenticação. A disponibilidade desses serviços não é controlada por este projeto, e mudanças feitas por eles podem afetar o funcionamento da integração.</p>
+
+        <h2 id="disponibilidade">6. Disponibilidade</h2>
+        <p>Não há garantia de funcionamento ininterrupto. O aplicativo pode ficar indisponível, ser modificado ou ser descontinuado a qualquer momento, sem aviso prévio.</p>
+
+        <h2 id="responsabilidade">7. Limitação de responsabilidade</h2>
+        <p>O aplicativo é oferecido sem custo, no estado em que se encontra, como projeto pessoal. Na extensão permitida pela lei, o responsável pelo projeto não responde por perdas indiretas decorrentes do uso ou da impossibilidade de uso do aplicativo, nem por falhas em serviços de terceiros. Nada nestes termos exclui direitos que a legislação aplicável assegure a você e que não possam ser afastados por contrato.</p>
+        <p>Mantenha cópias de segurança dos seus arquivos importantes, independentemente do uso do aplicativo.</p>
+
+        <h2 id="alteracoes">8. Alterações</h2>
+        <p>Estes termos podem ser atualizados futuramente. A versão vigente é a publicada nesta página, com a data da última atualização indicada no topo.</p>
+
+        <h2 id="contato">9. Contato</h2>
+        <p>Dúvidas sobre estes termos: {{contactHtml}}</p>
+      </article>
+    </div>
+  </div>
+</main>
+{{> footer}}
+</body>
+</html>

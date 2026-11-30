@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<title>Política de Privacidade — {{name}}</title>
+<meta name="description" content="Como o {{name}} utiliza informações e permissões relacionadas à integração com o Google Drive.">
+<meta property="og:title" content="Política de Privacidade — {{name}}">
+<meta property="og:description" content="Como o {{name}} utiliza informações e permissões relacionadas à integração com o Google Drive.">
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="conteudo">
+  <div class="container">
+    <div class="legal-head">
+      <p class="eyebrow">Documento legal</p>
+      <h1>Política de Privacidade</h1>
+      <p>{{name}} · Última atualização: {{privacyUpdated}}</p>
+    </div>
+    <div class="legal">
+      <nav class="toc" aria-label="Índice"><b>Nesta página</b>
+        <a href="#introducao">1. Introdução</a><a href="#informacoes">2. Informações acessadas</a><a href="#autenticacao">3. Autenticação</a><a href="#utilizacao">4. Utilização das informações</a><a href="#compartilhamento">5. Compartilhamento</a><a href="#armazenamento">6. Armazenamento e segurança</a><a href="#revogacao">7. Revogação de acesso</a><a href="#direitos">8. Direitos do usuário</a><a href="#alteracoes">9. Alterações</a><a href="#contato">10. Contato</a>
+      </nav>
+      <article>
+        <h2 id="introducao">1. Introdução</h2>
+        <p>Esta política descreve como o aplicativo <strong>{{name}}</strong> utiliza informações e permissões relacionadas à integração com o Google Drive. O {{name}} é um projeto independente, de uso pessoal, que facilita a conexão entre o Kodi e arquivos armazenados no Google Drive.</p>
+        <p>Este site é estático: não possui cadastro, contas de usuário, formulários, cookies de rastreamento nem ferramentas de análise de audiência. As fontes de texto são servidas pelo próprio site.</p>
+
+        <h2 id="informacoes">2. Informações acessadas</h2>
+        <p>Dependendo das permissões que você autorizar, o aplicativo poderá acessar informações e arquivos do seu Google Drive que sejam necessários para o funcionamento da integração. As permissões solicitadas são exibidas na tela de consentimento do Google no momento da autorização, e o acesso se limita ao que você aprovar ali.</p>
+        <p>Esta política não descreve coleta de dados além do que é necessário para essa integração.</p>
+
+        <h2 id="autenticacao">3. Autenticação</h2>
+        <p>A autenticação utiliza o protocolo OAuth 2.0 disponibilizado pelo Google. O processo é feito por meio de um servidor de autenticação próprio do projeto, no qual a sua senha do Google nunca é informada: o login ocorre nas páginas do próprio Google.</p>
+        <p>Você concede a autorização e pode revogá-la a qualquer momento nas configurações da sua Conta Google (veja a seção 7).</p>
+
+        <h2 id="utilizacao">4. Utilização das informações</h2>
+        <p>As informações acessadas são utilizadas exclusivamente para permitir as funcionalidades da integração entre o {{name}} e os serviços autorizados por você.</p>
+        <p>O uso e a transferência, para qualquer outro aplicativo, das informações recebidas das APIs do Google obedecerão à <a href="{{links.googleUserData}}" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+
+        <h2 id="compartilhamento">5. Compartilhamento de informações</h2>
+        <p>Não há intenção de comercializar informações pessoais, e o projeto não as vende nem as utiliza para publicidade.</p>
+        <p>O funcionamento da integração depende de serviços de terceiros, que tratam dados conforme as próprias políticas: o Google (Google Drive e Google OAuth), a plataforma que hospeda o servidor de autenticação (Vercel) e o GitHub, que hospeda este site. Esses provedores podem gerar registros técnicos de acesso na operação de suas infraestruturas.</p>
+
+        <h2 id="armazenamento">6. Armazenamento e segurança</h2>
+        <p>O projeto procura seguir o princípio de acesso mínimo e de proteção das credenciais. Segundo a documentação do servidor de autenticação utilizado, as credenciais do cliente OAuth (Client ID e Client Secret) ficam em variáveis de ambiente privadas na plataforma de hospedagem, e não no código público.</p>
+        <p>Nenhum sistema é totalmente imune a falhas, e esta política não promete garantias de segurança além das práticas descritas. Recomenda-se conceder apenas as permissões necessárias e revogar o acesso quando a integração não for mais utilizada.</p>
+
+        <h2 id="revogacao">7. Revogação de acesso</h2>
+        <p>Você pode revogar o acesso do aplicativo a qualquer momento nas configurações de segurança da sua Conta Google:</p>
+        <p><a href="{{links.googlePermissions}}" rel="noopener">{{links.googlePermissions}}</a></p>
+        <p>Nessa página, localize <strong>{{name}}</strong> na lista de apps com acesso à sua conta e escolha remover o acesso.</p>
+
+        <h2 id="direitos">8. Direitos do usuário</h2>
+        <p>Você pode:</p>
+        <ul>
+          <li>revogar as permissões concedidas;</li>
+          <li>interromper o uso da integração;</li>
+          <li>solicitar esclarecimentos sobre privacidade;</li>
+          <li>entrar em contato pelo canal indicado na seção 10.</li>
+        </ul>
+
+        <h2 id="alteracoes">9. Alterações nesta política</h2>
+        <p>Esta política pode ser atualizada. A versão vigente será sempre a disponibilizada nesta página, com a data da última atualização indicada no topo.</p>
+
+        <h2 id="contato">10. Contato</h2>
+        <p>Dúvidas sobre esta política: {{contactHtml}}</p>
+      </article>
+    </div>
+  </div>
+</main>
+{{> footer}}
+</body>
+</html>
