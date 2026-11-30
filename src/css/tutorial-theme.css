@@ -1,0 +1,17 @@
+/* Aplica a identidade dantweetplay ao tutorial (sobrescreve as variáveis do estilo original). */
+@font-face{font-family:"DM Sans";font-weight:400;font-display:swap;src:url("../fonts/dm-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:500;font-display:swap;src:url("../fonts/dm-sans-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"DM Sans";font-weight:700;font-display:swap;src:url("../fonts/dm-sans-latin-700-normal.woff2") format("woff2")}
+:root,:root:root{
+  --bg:#0C0C0C;--ink:#ffffff;--text:rgba(255,255,255,.86);--muted:rgba(255,255,255,.62);--line:rgba(255,255,255,.12);
+  --teal:#FF5A2F;--tealbg:#2a140d;--blue:#FFB040;--bluebg:#1d1a16;
+  --amber:#FF8C1A;--amberbg:#2e2010;--red:#ff6b7f;--redbg:#2a1014;
+  --green:#6ee7a0;--greenbg:#10261a;--code:#111115;--codetx:#f1e9e4;--chip:#181820;
+}
+body{font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.eyebrow{color:#FF8C1A}
+h1{background:linear-gradient(90deg,#FF003C 0%,#FF5A2F 52%,#FF8C1A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+h2{border-bottom-image:none;border-bottom-color:#FF5A2F}
+.codeblock button{border-color:rgba(255,255,255,.3)}
+img{border-radius:12px;background:#fff;padding:8px}
+a{color:#FFB040}
