@@ -1,0 +1,21 @@
+{
+  "name": "Kodi Google Drive",
+  "brand": "dantweetplay",
+  "tagline": "Integração pessoal entre o Kodi e o Google Drive",
+  "description": "Uma integração pessoal que facilita o acesso e a utilização de arquivos armazenados no Google Drive por meio do Kodi.",
+  "siteUrl": "https://dantweet.github.io/drive-login-kodi-tutorial",
+  "projectName": "drive-login-kodi-tutorial",
+  "repoUrl": "https://github.com/dantweet/drive-login-kodi-tutorial",
+  "contactEmail": "",
+  "privacyUpdated": "30 de novembro de 2026",
+  "termsUpdated": "30 de novembro de 2026",
+  "year": "2026",
+  "links": {
+    "googlePermissions": "https://myaccount.google.com/permissions",
+    "googleUserData": "https://developers.google.com/terms/api-services-user-data-policy",
+    "googleTerms": "https://policies.google.com/terms",
+    "kodi": "https://kodi.tv/",
+    "kodiTerms": "https://kodi.tv/about/",
+    "oauthServerRepo": "https://github.com/aldacco/drive-login"
+  }
+}

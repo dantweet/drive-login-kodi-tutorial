@@ -57,7 +57,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);color:v
 </head>
 <body>
 <div class="wrap">
-<nav aria-label="Sumário"><b>Sumário</b>
+<nav aria-label="Sumário"><a href="../" style="border-left:0;padding-left:0;font-weight:600">← Kodi Google Drive</a><b style="margin-top:14px">Sumário</b>
 <a href="#visao">Visão geral</a><a href="#funciona">Como funciona</a><a href="#p1">Passo 1 · Fork no GitHub</a><a href="#p2">Passo 2 · Vercel</a><a href="#p3">Passo 3 · Google Cloud</a><a href="#p4">Passo 4 · Variáveis e redeploy</a><a href="#p5">Passo 5 · Admin Console</a><a href="#p6">Passo 6 · Configurar o Kodi</a><a href="#p7">Passo 7 · Autenticar</a><a href="#problemas">Solução de problemas</a><a href="#checklist">Checklist</a><a href="#manutencao">Manutenção</a><a href="#refs">Referências</a>
 </nav>
 <main>
@@ -82,7 +82,7 @@ footer{margin-top:60px;padding-top:20px;border-top:1px solid var(--line);color:v
 
 <section id="funciona"><h2>Como a solução funciona</h2>
 <p>O Kodi delega o login ao servidor configurado no complemento (campo “Sign-in Server”). Ao trocar o servidor público pelo seu, o login passa a usar as <b>suas</b> credenciais OAuth.</p>
-<figure><img src="assets/arquitetura.png" alt="Kodi se comunica com o servidor OAuth na Vercel, que se comunica com o Google Cloud"><figcaption>Figura 1 — Arquitetura da solução</figcaption></figure>
+<figure><img src="../assets/arquitetura.png" alt="Kodi se comunica com o servidor OAuth na Vercel, que se comunica com o Google Cloud"><figcaption>Figura 1 — Arquitetura da solução</figcaption></figure>
 <h3>Serviços utilizados</h3>
 <div class="tw"><table><tr><th>Serviço</th><th>Finalidade</th></tr><tr><td><b>GitHub</b></td><td>Armazenar a sua cópia (fork) do código-fonte</td></tr><tr><td><b>Vercel</b></td><td>Hospedar o servidor de autenticação</td></tr><tr><td><b>Google Cloud</b></td><td>Criar credenciais OAuth e ativar a Google Drive API</td></tr><tr><td><b>Kodi</b></td><td>Executar o complemento Google Drive</td></tr><tr><td><b>Google Drive</b></td><td>Armazenar e acessar os arquivos</td></tr></table></div>
 <p>Repositório utilizado: <a href="https://github.com/aldacco/drive-login">github.com/aldacco/drive-login</a>. É a versão atualizada do projeto: <b>dispensa Redis</b> e guarda as credenciais do Google em <b>variáveis de ambiente privadas</b>.</p>

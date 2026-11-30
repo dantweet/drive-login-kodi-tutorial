@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<title>{{name}} — {{tagline}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{name}}">
+<meta property="og:description" content="{{description}}">
+{{> head}}
+</head>
+<body>
+{{> header}}
+<main id="conteudo">
+  <section class="hero">
+    <div class="container">
+      <div>
+        <p class="eyebrow">{{brand}} · projeto independente</p>
+        <h1><span class="grad">{{name}}</span></h1>
+        <p class="lead">{{description}}</p>
+        <ul class="badge-row">
+          <li>Uso pessoal</li><li>Projeto independente</li><li>Autorização via Google OAuth 2.0</li>
+        </ul>
+        <div class="btns">
+          <a class="btn btn-primary" href="#sobre">Conhecer o projeto</a>
+          <a class="btn btn-ghost" href="tutorial/">Ver o tutorial</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="img/icon.svg" width="260" height="260" alt="Ícone do {{name}}"></div>
+    </div>
+  </section>
+
+  <section class="block" id="sobre">
+    <div class="container">
+      <h2><span class="bar-accent"></span>Sobre o aplicativo</h2>
+      <p class="section-lead">O {{name}} é um projeto de integração que facilita a conexão entre o Kodi e arquivos armazenados no Google Drive. A autenticação usa o fluxo OAuth 2.0 do Google, por meio de um servidor de autenticação próprio, e o passo a passo de configuração está documentado no tutorial do projeto.</p>
+      <div class="grid">
+        <div class="card"><h3>Integração pessoal</h3><p>Mantido por {{brand}} para uso próprio. As páginas são públicas para fins de transparência e de configuração do OAuth no Google Cloud.</p></div>
+        <div class="card"><h3>Projeto independente</h3><p>Não é um produto oficial do Google nem do Kodi, e não tem afiliação, patrocínio ou endosso de nenhum dos dois.</p></div>
+        <div class="card"><h3>Documentado</h3><p>O <a href="tutorial/">tutorial</a> explica como configurar o complemento Google Drive do Kodi com um servidor OAuth próprio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="privacidade">
+    <div class="container">
+      <h2><span class="bar-accent"></span>Privacidade e segurança</h2>
+      <p class="section-lead">Princípios gerais que orientam o projeto. Os detalhes estão na <a href="privacy/">Política de Privacidade</a>.</p>
+      <div class="grid">
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Acesso com autorização</h3><p>O acesso ao Google Drive só ocorre mediante autorização concedida por você.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Autenticação do Google</h3><p>O login é feito pelos mecanismos de autenticação do Google (OAuth 2.0).</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Permissões concedidas</h3><p>O acesso depende das permissões aprovadas durante a autorização, e o projeto não deve solicitar mais do que o necessário.</p></div>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12h12"/><path d="M12 6l6 6-6 6"/><path d="M20 4v16"/></svg></div><h3>Revogação a qualquer momento</h3><p>Você pode revogar a autorização na sua Conta Google, em <a href="{{links.googlePermissions}}" rel="noopener">myaccount.google.com/permissions</a>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="links">
+    <div class="container">
+      <h2><span class="bar-accent"></span>Links importantes</h2>
+      <div class="grid" style="margin-top:24px">
+        <a class="card" href="privacy/"><h3>Política de Privacidade →</h3><p>Como o projeto trata informações e permissões.</p></a>
+        <a class="card" href="terms/"><h3>Termos de Uso →</h3><p>Condições gerais de uso do projeto.</p></a>
+        <a class="card" href="tutorial/"><h3>Tutorial →</h3><p>Google Drive no Kodi com servidor OAuth próprio.</p></a>
+        <div class="card"><h3>Contato e suporte</h3><p>{{contactShort}}</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+{{> footer}}
+</body>
+</html>
